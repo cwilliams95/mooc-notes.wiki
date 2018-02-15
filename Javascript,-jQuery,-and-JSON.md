@@ -1,5 +1,7 @@
-# Week 1 of Javascript, jQuery, and JSON by The University of Michigan
+# Table of Contents
+  1. [week 1](#week-1)
 
+# Week 1
 ## Course Introduction
 - This is a MVC(Model-View-Controller) based course
 - Focus is on browser-based JS, not server-side (Node.js) 
@@ -28,8 +30,8 @@
 - *==* is numerical equality (*false == 0*)
   *===* is 'identical to' (*false !=== 0*)
 
-  - *isNaN()* to check for NaNs
+ - *isNaN()* to check for NaNs
 
-  - By default functions have GLOBAL scope. So include a declaration (var or const) to declare as local.
+ - By default functions have GLOBAL scope. So include a declaration (var or const) to declare as local.
 
-  - 
+ - 
