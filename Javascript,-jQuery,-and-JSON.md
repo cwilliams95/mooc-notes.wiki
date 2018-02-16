@@ -1,5 +1,7 @@
+# Course by The University of Michigan
+
 # Table of Contents
-  1. [week 1](#week-1)
+  1. [Week 1](#week-1)
 
 # Week 1
 ## Course Introduction
@@ -34,4 +36,9 @@
 
  - By default functions have GLOBAL scope. So include a declaration (var or const) to declare as local.
 
+ - Array constructor: *var arr = Array(1,2);* and [] is shorthand
+
+ - looping: *for (val in vals)* where *val* would be the key for key-value pairs and *vals[val]* would be the value
+
+ ## DOM
  - 
