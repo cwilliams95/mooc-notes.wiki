@@ -27,7 +27,7 @@
 - **THERE IS A GODDAMN BUTTON IN THE CONSOLE TO PRETTIFY JS**
 
 ## JS Core Language Features
-- **Style: ** Use single quotes for str constants (to differentiate from HTML double quotes)
+- **Style:** Use single quotes for str constants (to differentiate from HTML double quotes)
 
 - *==* is numerical equality (*false == 0*)
   *===* is 'identical to' (*false !=== 0*)
