@@ -95,7 +95,7 @@
   - Help form the blood-brain barrier and the brain-ependymal barrier
   - Help form scars in necrotic neural tissues
   
-- **Oligodendrocyte:** Specialists. Found in white matter and form myelin, unlike in the peripheral nerves where Schwann cells make myelin.
+- **Oligodendrocyte:**[Image](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Neuron_with_oligodendrocyte_and_myelin_sheath.svg/410px-Neuron_with_oligodendrocyte_and_myelin_sheath.svg.png) Specialists. Found in white matter and form myelin, unlike in the peripheral nerves where Schwann cells make myelin.
   - Generate *myelin*, which aids in the propagation of neural signals along myelinated axons by decreasing the leakage of ions from the myelin membrane. There are gaps between these membranes called "*nodes of Ranvier*" that provide a place for ion channels and pumps to contribute to the signal traveling along the axon.
   - Add antigens(foreign substances to initiate immune response) that affect axon growth in a developing or recovering brain.
   - Also presents antigens subject to attack by CNS diseases (like MS)
@@ -113,12 +113,14 @@
 - **Oligodendrocyte Precursor:** Scattered throughout white matter, mainly lead to oligodendrocytes, but can also be astrocytes or neurons
 
 ### Blood-Brain Barrier
+[Great Visualization of the Blood-Brain Barrier](http://deskarati.com/wp-content/uploads/2014/06/blood-brain-barrier.jpeg)
 - Specialized permeability barrier between capillary endothelium and the extracellular space in neural tissue. Formed by **tight junctions** between capillary and ethelial cells along with **astrocyte feet**. This seals the spaces between overlapping endothelial regions. The capillaries are also sealed in by astrocyte foot processes surrounding them.
 - This means water-soluble molecules can't diffuse into the CNS. Pathological/toxic microbes are also kept out.
 - There are active and passive ways of getting other molecules, like glucose and amino acids, across this barrier. Some drugs are designed specifically to pass this barrier.
 - In some areas, this barrier is porous, allowing things like proteins to pass (for example: near the hypothalmus/pineal gland for horomonal distribution)
 
 ## Basic Orientation of Brain Anatomy
+[Brain Planes and Orientation](https://faculty.washington.edu/chudler/slice.html)
 - Anterior/Rostral: Front of the brain
 - Posterior/Caudal: Back of the brain
   - Caudal relative to the forebrain(top) being the posterior part of the occipital lobe and relative to the brainstem/spinal cord being the inferior(lower) part
