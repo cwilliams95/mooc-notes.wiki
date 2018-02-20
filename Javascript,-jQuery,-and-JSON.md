@@ -6,7 +6,7 @@
 # Week 1
 ## Course Introduction
 - This is a MVC(Model-View-Controller) based course
-- Focus is on browser-based JS, not server-side (Node.js) 
+- Focus is on browser-based JS, not server-side (Node.js)
 
 ## JS Overview
 - Invented by Brandon Eich on NetScape in 1995. Named after Java, based on C.
@@ -42,3 +42,9 @@
 
  ## DOM
  - *console.dir()* gives the expandable subtree of the selector
+
+ ## Syntax Tidbits
+ - Checking if a str contains a char: *str.indexOf('c') == -1*
+
+# Fin
+### This is an introductory course that focuses heavily on PHP, which I am not interested in. I am abandoning this course, but will leave these notes up.
