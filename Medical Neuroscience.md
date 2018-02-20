@@ -75,5 +75,58 @@
   - Synapses (axon terminals):  Specialized contacts for transferring signals. Electrical or Chemical. Either direct contact with another neuron or a space to transmit chemicals to communicate with another neuron. Sometimes, rather than forming a single terminal synapse, an axon will have synapses throughout, called synaptic boutons which output en passant (in passage)
 - Organization: When in parallel neurons come together to form neural tissue. The input/output zones of the neurons form **gray matter** vs the conducting zones (axons and glials) of the neurons forming **white matter**.
 - Classes of Neurons: 
-  - *Cortical Pyramidal Cell*: *Projection neuron* (axon that projects some distance vs *interneurons* whose axons are short). Often *exitatory* (more likely to make neighbors send their signal vs *inhibitory*). 
+  - *Cortical Pyramidal Cell*: *Projection neuron* (axon that projects some distance vs *interneurons* whose axons are short). Often *excitatory* (more likely to make neighbors send their signal vs *inhibitory*). 
   - *Sensory Neuron*: Cell body in the Dorsal Root Ganglia(DRG) associated w/ spinal nerves. If sending signals **into** the spinal cord, we call it *afferent*. If sending signals **out of** the spinal cord, we call it *efferent*. 
+
+## Non-neural cells of the CNS
+### Neuroglia Overview
+- Support metabolic and signaling functions of neurons, both electrical and chemical
+- Participates in neuron circuit formation and synaptic plasticity
+- Make myelin (insulating axons)
+- contribute to formation of blood-brain barrier
+- participate in inflammatory response in injured neural tissue
+- Contribute to formation of scar tissue in brain and spinal cord
+
+### Types of Glial Cells
+- **Astrocyte:** found in gray matter, associated with cell bodies, dendrites and synapses. 
+  - They help maintaining ionic balance of extracellular fluids.
+  - Take up and process neurotransmitters from synaptic clefts.
+  - Help form new synapses/circuits (fairly new discovery)
+  - Help form the blood-brain barrier and the brain-ependymal barrier
+  - Help form scars in necrotic neural tissues
+  
+- **Oligodendrocyte:** Specialists. Found in white matter and form myelin, unlike in the peripheral nerves where Schwann cells make myelin.
+  - Generate *myelin*, which aids in the propagation of neural signals along myelinated axons by decreasing the leakage of ions from the myelin membrane. There are gaps between these membranes called "*nodes of Ranvier*" that provide a place for ion channels and pumps to contribute to the signal traveling along the axon.
+  - Add antigens(foreign substances to initiate immune response) that affect axon growth in a developing or recovering brain.
+  - Also presents antigens subject to attack by CNS diseases (like MS)
+
+- **Microglial Cell:** Mononuclear phagocyte(bacteria-eater) in the CNS, migrated into the brain during development.
+  - Two forms: amoeboid and ramified
+    - Ramified: Dormant state, lying in wait for injury or inflammation
+    - Amoeboid: Activated state, mobile and engaged in phagocytic activity
+  - When activated they can secrete signaling molecules(cytokines) that affect local responses to inflammation
+
+- **Glial Stem Cell:** Subset of immature astrocytes, near ventricles often adjacent to blood vessels
+  - May make more stem cells (as they do), mature to astrocytes/oligodendrocytes/neurons
+  - Have properties of somatic stem cells: proliferation, self-renewal, potency to make different types of cells
+
+- **Oligodendrocyte Precursor:** Scattered throughout white matter, mainly lead to oligodendrocytes, but can also be astrocytes or neurons
+
+### Blood-Brain Barrier
+- Specialized permeability barrier between capillary endothelium and the extracellular space in neural tissue. Formed by **tight junctions** between capillary and ethelial cells along with **astrocyte feet**. This seals the spaces between overlapping endothelial regions. The capillaries are also sealed in by astrocyte foot processes surrounding them.
+- This means water-soluble molecules can't diffuse into the CNS. Pathological/toxic microbes are also kept out.
+- There are active and passive ways of getting other molecules, like glucose and amino acids, across this barrier. Some drugs are designed specifically to pass this barrier.
+- In some areas, this barrier is porous, allowing things like proteins to pass (for example: near the hypothalmus/pineal gland for horomonal distribution)
+
+## Basic Orientation of Brain Anatomy
+- Anterior/Rostral: Front of the brain
+- Posterior/Caudal: Back of the brain
+  - Caudal relative to the forebrain(top) being the posterior part of the occipital lobe and relative to the brainstem/spinal cord being the inferior(lower) part
+- Superior/Dorsal: Top
+  - For the brainstem dorsal means towards the back(posterior)
+- Inferior/Ventral: Bottom
+  - For the brainstem ventral is forward(anterior)
+- Superior and inferior still mean top and bottom relative to the brainstem
+- Midsagittal Plane: Divides hemispheres down the middle
+- Medial means toward the midsagittal plane and lateral means toward the outside relative to the midsagittal plane.
+- There is a bend from the forebrain to the back (the brainstem is at an angle). This is called the *cephalic flexure*. You can think of this as the brainstem being rotated along with its points of relativity when compared to the forebrain.

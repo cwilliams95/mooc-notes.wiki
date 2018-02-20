@@ -1,4 +1,4 @@
-# Course by The University of Michigan
+### Course by The University of Michigan
 
 # Table of Contents
   1. [Week 1](#week-1)
@@ -41,4 +41,4 @@
  - looping: *for (val in vals)* where *val* would be the key for key-value pairs and *vals[val]* would be the value
 
  ## DOM
- - 
+ - *console.dir()* gives the expandable subtree of the selector
