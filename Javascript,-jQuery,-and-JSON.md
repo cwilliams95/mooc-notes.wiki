@@ -2,6 +2,7 @@
 
 # Table of Contents
   1. [Week 1](#week-1)
+  2. [Week 2](#week-2)
 
 # Week 1
 ## Course Introduction
@@ -42,3 +43,5 @@
 
  ## DOM
  - *console.dir()* gives the expandable subtree of the selector
+
+ # Week 2

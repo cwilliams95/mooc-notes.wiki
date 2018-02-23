@@ -2,6 +2,7 @@
 
 # Table of Contents
   1. [Week 1](#week-1)
+  2. [Week 2](#week-2)
 
 # Week 1
 ## Course Overview
@@ -95,7 +96,7 @@
   - Help form the blood-brain barrier and the brain-ependymal barrier
   - Help form scars in necrotic neural tissues
   
-- **Oligodendrocyte:**[Image](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Neuron_with_oligodendrocyte_and_myelin_sheath.svg/410px-Neuron_with_oligodendrocyte_and_myelin_sheath.svg.png) Specialists. Found in white matter and form myelin, unlike in the peripheral nerves where Schwann cells make myelin.
+- **Oligodendrocyte:**[ (Image) ](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Neuron_with_oligodendrocyte_and_myelin_sheath.svg/410px-Neuron_with_oligodendrocyte_and_myelin_sheath.svg.png) Specialists. Found in white matter and form myelin, unlike in the peripheral nerves where Schwann cells make myelin.
   - Generate *myelin*, which aids in the propagation of neural signals along myelinated axons by decreasing the leakage of ions from the myelin membrane. There are gaps between these membranes called "*nodes of Ranvier*" that provide a place for ion channels and pumps to contribute to the signal traveling along the axon.
   - Add antigens(foreign substances to initiate immune response) that affect axon growth in a developing or recovering brain.
   - Also presents antigens subject to attack by CNS diseases (like MS)
@@ -132,3 +133,8 @@
 - Midsagittal Plane: Divides hemispheres down the middle
 - Medial means toward the midsagittal plane and lateral means toward the outside relative to the midsagittal plane.
 - There is a bend from the forebrain to the back (the brainstem is at an angle). This is called the *cephalic flexure*. You can think of this as the brainstem being rotated along with its points of relativity when compared to the forebrain.
+
+# Week 2
+## Lateral Surface of the Brain
+[Great anatomical study material](http://www.columbia.edu/itc/hs/medical/neuroanatomy/neuroanat/)
+
